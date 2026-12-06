@@ -13,7 +13,7 @@
 - 문제를 구조적으로 바라보는 관점
 - 문제의 근본 원인을 파악하는 분석
 - 데이터와 근거를 기반으로 한 검증과 개선
-- 산업 현장의 문제와 기술을 연결하는 사고
+- 현장의 문제와 기술을 연결하는 사고
 
 ## Experience
 
@@ -23,8 +23,8 @@
 
 ## Tech Stack
 
-- **Language & Backend:** Python, SQL, Django
-- **AI Engineering:** RAG, 검색 및 평가
+- **Language & Backend:** Python, SQL, JavaScript, Django, Vue
+- **AI Engineering:** LLM, RAG, Embedding, Vector DB, Reranking
 - **Tools:** Git, GitHub
 
 ## Projects
